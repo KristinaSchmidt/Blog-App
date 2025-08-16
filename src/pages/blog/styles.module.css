@@ -1,0 +1,45 @@
+.header{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.title{
+  margin: 0;
+  font-size: 26px;
+}
+
+.box{
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.content{
+  line-height: 1.6;
+}
+
+.actions{
+  margin-top: 12px;
+  display: flex;
+  gap: 10px;
+}
+
+.btn{
+  appearance: none;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  color: #0f172a;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.btn:hover{
+  background: #eef2f7;
+}
+
+.notFound{
+  color: #b91c1c;
+}
